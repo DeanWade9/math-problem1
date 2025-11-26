@@ -1,0 +1,5 @@
+{
+  "name": "Quadratic Master: Geometry Solver",
+  "description": "An interactive, animated solver for a specific quadratic function geometry problem involving area and angle existence.",
+  "requestFramePermissions": []
+}
